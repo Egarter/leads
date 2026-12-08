@@ -1,0 +1,5 @@
+# resultado da validação: tem e-mails de pessoas, não versionar
+resultado-validacao.csv
+.env
+__pycache__/
+.DS_Store

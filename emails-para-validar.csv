@@ -1,0 +1,66 @@
+email,marca,pessoa,padrao
+ricardo@barthelemy.com.br,Barthelemy,Ricardo Ariel Fleury da Costa Nobel,nome
+ricardo.nobel@barthelemy.com.br,Barthelemy,Ricardo Ariel Fleury da Costa Nobel,nome.sobrenome
+rnobel@barthelemy.com.br,Barthelemy,Ricardo Ariel Fleury da Costa Nobel,inicial+sobrenome
+ricardonobel@barthelemy.com.br,Barthelemy,Ricardo Ariel Fleury da Costa Nobel,nomesobrenome
+paulo@myplace.com.br,My Place,Paulo (nao socio),confirmar o que ja foi achado
+marcelo@myplace.com.br,My Place,Marcelo da Silva Rodrigues,nome
+marcelo.rodrigues@myplace.com.br,My Place,Marcelo da Silva Rodrigues,nome.sobrenome
+mrodrigues@myplace.com.br,My Place,Marcelo da Silva Rodrigues,inicial+sobrenome
+vanessa@myplace.com.br,My Place,Vanessa Dalmaso Rodrigues,nome
+vanessa.rodrigues@myplace.com.br,My Place,Vanessa Dalmaso Rodrigues,nome.sobrenome
+vrodrigues@myplace.com.br,My Place,Vanessa Dalmaso Rodrigues,inicial+sobrenome
+gustavo@paccoby.com.br,Paccoby,Gustavo Provenza Guazzelli,nome
+gustavo.guazzelli@paccoby.com.br,Paccoby,Gustavo Provenza Guazzelli,nome.sobrenome
+gguazzelli@paccoby.com.br,Paccoby,Gustavo Provenza Guazzelli,inicial+sobrenome
+yasmin@leloynparfums.com.br,Le Loyn,Yasmin Maciel Braga,nome
+yasmin.braga@leloynparfums.com.br,Le Loyn,Yasmin Maciel Braga,nome.sobrenome
+ybraga@leloynparfums.com.br,Le Loyn,Yasmin Maciel Braga,inicial+sobrenome
+guilherme@hoomy.com.br,Hoomy / Minimal Care,Guilherme Junqueira Puliti Andrade Barros,nome
+guilherme.barros@hoomy.com.br,Hoomy / Minimal Care,Guilherme Junqueira Puliti Andrade Barros,nome.sobrenome
+pedro@hoomy.com.br,Hoomy / Minimal Care,Pedro Marques Nasser de Carvalho,nome
+pedro.carvalho@hoomy.com.br,Hoomy / Minimal Care,Pedro Marques Nasser de Carvalho,nome.sobrenome
+rafael@hoomy.com.br,Hoomy / Minimal Care,Rafael Nogueira Salomao,nome
+rosilene@uzeluma.com.br,Uze Luma,Rosilene Maria Maia Ventura,nome
+rosilene.ventura@uzeluma.com.br,Uze Luma,Rosilene Maria Maia Ventura,nome.sobrenome
+rventura@uzeluma.com.br,Uze Luma,Rosilene Maria Maia Ventura,inicial+sobrenome
+isabela@looselabel.com.br,Loose Label,Isabela Ramos Botelho Amaral,nome
+simone@chemiserie.com.br,Chemiserie,Simone Callegario Penna Bastos,nome
+simone.bastos@chemiserie.com.br,Chemiserie,Simone Callegario Penna Bastos,nome.sobrenome
+sbastos@chemiserie.com.br,Chemiserie,Simone Callegario Penna Bastos,inicial+sobrenome
+leticia@perfumistta.com.br,Perfumistta,Leticia Rabello Antunes,nome
+leticia.antunes@perfumistta.com.br,Perfumistta,Leticia Rabello Antunes,nome.sobrenome
+lantunes@perfumistta.com.br,Perfumistta,Leticia Rabello Antunes,inicial+sobrenome
+joao@usekoraskin.com.br,Koraskin,Joao Gabriel Martins Vales,nome
+joao.vales@usekoraskin.com.br,Koraskin,Joao Gabriel Martins Vales,nome.sobrenome
+jvales@usekoraskin.com.br,Koraskin,Joao Gabriel Martins Vales,inicial+sobrenome
+joaogabriel@usekoraskin.com.br,Koraskin,Joao Gabriel Martins Vales,nome composto
+freire@chamatte.com.br,Cha Matte,Freire (nao socio),confirmar o que ja foi achado
+lygiane@chamatte.com.br,Cha Matte,Lygiane Neris Barzani,nome
+lygiane.barzani@chamatte.com.br,Cha Matte,Lygiane Neris Barzani,nome.sobrenome
+lbarzani@chamatte.com.br,Cha Matte,Lygiane Neris Barzani,inicial+sobrenome
+gustavo@cyberchains.com.br,Cyberchains,Gustavo Correa Tavares,nome
+gustavo.tavares@cyberchains.com.br,Cyberchains,Gustavo Correa Tavares,nome.sobrenome
+gtavares@cyberchains.com.br,Cyberchains,Gustavo Correa Tavares,inicial+sobrenome
+felipe@oaristocrata.com,O Aristocrata,Felipe Bandeira Goncalves,nome
+felipe.goncalves@oaristocrata.com,O Aristocrata,Felipe Bandeira Goncalves,nome.sobrenome
+joao@oaristocrata.com,O Aristocrata,Joao Luiz Trybus,nome
+joao.trybus@oaristocrata.com,O Aristocrata,Joao Luiz Trybus,nome.sobrenome
+mateus@oaristocrata.com,O Aristocrata,Mateus Mori Tuon,nome
+mateus.tuon@oaristocrata.com,O Aristocrata,Mateus Mori Tuon,nome.sobrenome
+frederico@mysupplies.com.br,MySupplies,Frederico Calixto Lemos,nome
+frederico.lemos@mysupplies.com.br,MySupplies,Frederico Calixto Lemos,nome.sobrenome
+fred@mysupplies.com.br,MySupplies,Frederico Calixto Lemos,apelido
+joao@mysupplies.com.br,MySupplies,Joao Pedro Righetto Souza,nome
+joaopedro@mysupplies.com.br,MySupplies,Joao Pedro Righetto Souza,nome composto
+renata@lecmo.com.br,Lecmo,Renata Maria Baptista Cavalcante,confirmar o que ja foi achado
+soraya@lecmo.com.br,Lecmo,Soraya Maria El Maalouli,nome
+paula@paulavanessa.com,Paula Vanessa Boutique,Paula Vanessa Magalhaes Bleichevel,nome
+breno@maisondubai.com.br,Maison Dubai,Breno Cesar Soares de Carvalho,nome
+breno.carvalho@maisondubai.com.br,Maison Dubai,Breno Cesar Soares de Carvalho,nome.sobrenome
+carlos@maisondubai.com.br,Maison Dubai,Carlos Augusto Elias Domingues,nome
+carlos.domingues@maisondubai.com.br,Maison Dubai,Carlos Augusto Elias Domingues,nome.sobrenome
+marina@aostamoveis.com.br,Aosta Moveis / The Poet,Marina Assmann Ferrari,nome
+marina.ferrari@aostamoveis.com.br,Aosta Moveis / The Poet,Marina Assmann Ferrari,nome.sobrenome
+giulia@aostamoveis.com.br,Aosta Moveis / The Poet,Giulia Serro de Bastos,nome
+giulia.bastos@aostamoveis.com.br,Aosta Moveis / The Poet,Giulia Serro de Bastos,nome.sobrenome
